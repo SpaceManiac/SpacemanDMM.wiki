@@ -14,11 +14,13 @@
 
 1. Download a recent [extools.dll] release and place it alongside your `.dme`
    file.
-2. Add the following code early in your initialization, for example at the top
+2. Add this snippet to your codebase and call it early in your initialization, for example at the top
    of `/world/New()`:
     ```dm
-    if (fexists("./extools.dll"))
-        call("./extools.dll", "debug_initialize")()
+    /world/proc/enable_debugger()
+        var/dll = world.GetConfig("env", "EXTOOLS_DLL") || (fexists("./extools.dll") && "./extools.dll")
+        if (dll)
+            call(dll, "debug_initialize")()
     ```
 3. The debugger will automatically activate when the project is run with F5.
 
@@ -49,7 +51,7 @@ port numbers match.
 
 ### Environment variables
 
-The environment variables `EXTOOLS_MODE` and `EXTOOLS_PORT` are set when
+The environment variables `EXTOOLS_DLL`, `EXTOOLS_MODE`, and `EXTOOLS_PORT` are set when
 running from within Visual Studio Code. They can be read with the
 [`world.GetConfig`][getconfig] proc. The first parameter to `debug_initialize`
 will override `EXTOOLS_MODE` and the second parameter will override
@@ -60,5 +62,8 @@ The available modes are:
 * LAUNCHED: connect out to the given port.
 * BACKGROUND: listen for connections on the given port in the background.
 * BLOCK: wait for a connection on the given port before resuming.
+
+`EXTOOLS_DLL` is set to a path to a `.dll` bundled with and compatible with the current
+version of the language server. It can be overridden by changing the code of `enable_debugger`.
 
 [getconfig]: http://www.byond.com/docs/ref/info.html#/world/proc/GetConfig
