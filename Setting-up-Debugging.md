@@ -20,7 +20,7 @@ Add this proc to your codebase and call it at the top of `/world/New()`:
         call(dll, "debug_initialize")()
 ```
 
-The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging.
+The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
 
 [extools.dll]: https://github.com/MCHSL/extools/releases
 
