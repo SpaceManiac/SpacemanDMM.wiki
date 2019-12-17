@@ -15,7 +15,7 @@ Add this proc to your codebase and call it at the top of `/world/New()`:
 
 ```dm
 /world/proc/enable_debugger()
-    var/dll = world.GetConfig("env", "EXTOOLS_DLL") || (fexists("./extools.dll") && "./extools.dll")
+    var/dll = world.GetConfig("env", "EXTOOLS_DLL")
     if (dll)
         call(dll, "debug_initialize")()
 ```
@@ -59,4 +59,12 @@ Read more about [world.GetConfig](http://www.byond.com/docs/ref/info.html#/world
 
 ### Bundled Extools
 
-To ensure compatibility, debug adapter releases bundle a copy of the `extools.dll` debugging hooks which they know how to communicate with and set `EXTOOLS_DLL` accordingly. If you don't want to use the bundled DLL, remove the relevant logic from `/world/proc/enable_debugger`. The debug adapter also sets `EXTOOLS_MODE` and `EXTOOLS_PORT` to appropriate values automatically.
+To ensure compatibility, debug adapter releases bundle a copy of the `extools.dll` debugging hooks which they know how to communicate with and set `EXTOOLS_DLL` accordingly. If you don't want to use the bundled DLL, replace the relevant logic:
+
+```dm
+/world/proc/enable_debugger()
+    if (fexists("./extools.dll"))
+        call("./extools.dll", "debug_initialize")()
+```
+
+The debug adapter also sets `EXTOOLS_MODE` and `EXTOOLS_PORT` to appropriate values automatically.
