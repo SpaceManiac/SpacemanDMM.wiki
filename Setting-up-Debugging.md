@@ -61,5 +61,3 @@ Read more about [world.GetConfig](http://www.byond.com/docs/ref/info.html#/world
 ### Bundled Extools
 
 To ensure compatibility, debug adapter releases bundle a copy of the `extools.dll` debugging hooks which they know how to communicate with and set `EXTOOLS_DLL` accordingly. To use a locally built DLL, set the `dreammaker.extoolsDLL` key in Visual Studio Code's `settings.json`.
-
-The debug adapter also sets `EXTOOLS_MODE` and `EXTOOLS_PORT` to appropriate values automatically.
