@@ -54,7 +54,7 @@ Set `EXTOOLS_MODE` when running DreamSeeker or DreamDaemon or adjust `enable_deb
 * BLOCK: wait for a connection on the given port before resuming.
 
 Edit `launch.json`, click "Add Configuration", and choose "BYOND: Attach to debugger". Ensure the
-port numbers match.
+port numbers match. You will also need to set `EXTOOLS_DLL`.
 
 Read more about [world.GetConfig](http://www.byond.com/docs/ref/info.html#/world/proc/GetConfig).
 
