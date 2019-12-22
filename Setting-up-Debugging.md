@@ -2,7 +2,8 @@
 
 1. Install the [DreamMaker Language Client][dmlc] extension for [Visual Studio Code][vsc].
 2. Press Ctrl+Shift+D to access the Debug view.
-3. Click the gear icon ![create-launch-json][gear] to create the launch configuration.
+3. Click the "create a launch.json file" link to create a launch configuration.
+   1. On older versions, click the gear icon ![create-launch-json][gear].
 4. From now on, pressing F5 will build and run the project.
 
 [dmlc]: https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient
