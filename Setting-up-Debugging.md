@@ -20,13 +20,27 @@ To enable debugging on your codebase, add this proc and call it at the top of `/
 
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
 
-[extools.dll]: https://github.com/MCHSL/extools/releases
-
 ## Using the debugger
 
 For a general overview, read [Debugging in Visual Studio Code][vscode-debug].
 
 [vscode-debug]: https://code.visualstudio.com/docs/editor/debugging
+
+# Troubleshooting
+
+## "Unable to determine offset in proc"
+
+Ensure that debugging information is enabled for your project by adding `#define DEBUG` after the `// BEGIN_PREFERENCES` line in your `.dme` file:
+
+```dm
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+```
+
+Alternatively, in DreamMaker's Build > Preferences menu, check this box:
+
+> ![Generate debugging information](https://i.imgur.com/09Af9Tt.png)
 
 # Advanced configuration
 
