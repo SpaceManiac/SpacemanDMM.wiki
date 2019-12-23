@@ -1,10 +1,14 @@
 ## Setting up Build & Run
 
 1. Install the [DreamMaker Language Client][dmlc] extension for [Visual Studio Code][vsc].
-2. Press Ctrl+Shift+D to access the Debug view.
-3. Click the "create a launch.json file" link to create a launch configuration.
-   * On older versions, click the gear icon ![create-launch-json][gear].
-4. From now on, pressing F5 will build and run the project.
+2. Press Ctrl+Shift+B to build.
+3. Press F5 to build & run.
+
+If hitting F5 appears to do nothing:
+
+1. Press Ctrl+Shift+D to access the debug view.
+2. Click the "create a launch.json file" link.
+3. Hitting F5 should now work.
 
 [dmlc]: https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient
 [vsc]: https://code.visualstudio.com/
@@ -12,7 +16,7 @@
 
 ## Setting up debugging
 
-Add this proc to your codebase and call it at the top of `/world/New()`:
+To enable debugging on your codebase, add this proc and call it at the top of `/world/New()`:
 
 ```dm
 /world/proc/enable_debugger()
@@ -32,6 +36,10 @@ For a general overview, read [Debugging in Visual Studio Code][vscode-debug].
 [vscode-debug]: https://code.visualstudio.com/docs/editor/debugging
 
 # Advanced configuration
+
+### Create launch.json
+
+Click the "create a launch.json file" link in the Debug and Run view, or click the gear icon ![create-launch-json][gear] while a debug session is active.
 
 ### Run without building
 Edit `launch.json` and remove or comment out the `"preLaunchTask"` line.
