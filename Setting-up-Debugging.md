@@ -26,9 +26,9 @@ For a general overview, read [Debugging in Visual Studio Code][vscode-debug].
 
 [vscode-debug]: https://code.visualstudio.com/docs/editor/debugging
 
-# Troubleshooting
+## Troubleshooting
 
-## "Unable to determine offset in proc"
+### "Unable to determine offset in proc"
 
 Ensure that debugging information is enabled for your project by adding `#define DEBUG` after the `// BEGIN_PREFERENCES` line in your `.dme` file:
 
@@ -41,6 +41,14 @@ Ensure that debugging information is enabled for your project by adding `#define
 Alternatively, in DreamMaker's Build > Preferences menu, check this box:
 
 > ![Generate debugging information](https://i.imgur.com/09Af9Tt.png)
+
+### "Could not find task 'dm: build - yourstation.dme'"
+
+There are several possible resolutions:
+
+* Remove `"task.autoDetect": "false"` from your VSC `settings.json`.
+* Manually add or adjust a custom build task in `tasks.json` to have the label `"dm: build - yourstation.dme"`.
+* Remove `"preLaunchTask"` in `launch.json` or change its value to the label of a custom build task.
 
 # Advanced configuration
 
