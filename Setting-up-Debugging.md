@@ -50,6 +50,10 @@ There are several possible resolutions:
 * Manually add or adjust a custom build task in `tasks.json` to have the label `"dm: build - yourstation.dme"`.
 * Remove `"preLaunchTask"` in `launch.json` or change its value to the label of a custom build task.
 
+### "convertToDto unexpected type"
+
+If you configured "Dreammaker: Byond Path", ensure at least one entry points to the root directory of a Windows BYOND installation (not `bin`).
+
 # Advanced configuration
 
 ### Create launch.json
