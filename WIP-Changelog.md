@@ -17,5 +17,6 @@ DM language updates apply to all components.
 - Add configuration option for `final_var` warnings (by spookydonut, #157).
 - Warn about invalid `filter()` keyword arguments (by spookydonut, #154).
 - Add off-by-default lint to forbid relative pathing (by spookydonut, #150).
+- Add static return types for built-in global procs (by spookydonut, #128).
 
 ## DMM-Tools v? <!-- previous: 1.1.0 -->
