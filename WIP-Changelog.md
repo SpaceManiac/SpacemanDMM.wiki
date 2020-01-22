@@ -6,11 +6,15 @@ DM language updates apply to all components.
 - Add /world/proc/Profile (by spookydonut, #155).
 - Readd override-precedes-definition handling (by spookydonut, #147).
 - Fix regression on `defined()` preprocessing (by spookydonut, #152).
+- Fix `new .()` not parsing correctly (by spookydonut, #153).
 
 ## Language Server v? <!-- previous: 1.2.0 -->
 
 ## dmdoc v? <!-- previous: 1.1.1 -->
+- Add option to disable using the `name` var in the type tree (by spookydonut, #149).
 
 ## DreamChecker v? <!-- previous: 1.2.0 -->
+- Add configuration option for `final_var` warnings (by spookydonut, #157).
+- Warn about invalid `filter()` keyword arguments (by spookydonut, #154).
 
 ## DMM-Tools v? <!-- previous: 1.1.0 -->
