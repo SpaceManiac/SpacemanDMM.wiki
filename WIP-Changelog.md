@@ -16,5 +16,6 @@ DM language updates apply to all components.
 ## DreamChecker v? <!-- previous: 1.2.0 -->
 - Add configuration option for `final_var` warnings (by spookydonut, #157).
 - Warn about invalid `filter()` keyword arguments (by spookydonut, #154).
+- Add off-by-default lint to forbid relative pathing (by spookydonut, #150).
 
 ## DMM-Tools v? <!-- previous: 1.1.0 -->
