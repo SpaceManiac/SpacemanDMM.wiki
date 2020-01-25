@@ -2,11 +2,12 @@
 
 ## DM Language
 DM language updates apply to all components.
+- Add various BYOND 513 beta builtin declarations.
 - Fix incorrect locations of warnings in "else if" conditions (by spookydonut, #144).
-- Add /world/proc/Profile (by spookydonut, #155).
 - Readd override-precedes-definition handling (by spookydonut, #147).
 - Fix regression on `defined()` preprocessing (by spookydonut, #152).
 - Fix `new .()` not parsing correctly (by spookydonut, #153).
+- Fix constant evaluation of expressions like `10 ** -1` (by spookydonut, #164).
 
 ## Language Server v? <!-- previous: 1.2.0 -->
 
