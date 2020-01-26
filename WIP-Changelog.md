@@ -15,6 +15,7 @@ DM language updates apply to all components.
 - Add option to disable using the `name` var in the type tree (by spookydonut, #149).
 - Add links to parent vars and procs when documented (#93).
 - Add automatic cross-link syntax (#92).
+- Add deep-linking attributes to Markdown headings (#91).
 
 ## DreamChecker v1.3.0 <!-- previous: 1.2.0 -->
 - Add configuration option for `final_var` warnings (by spookydonut, #157).
