@@ -9,6 +9,7 @@ Repos using 1.2
 * https://github.com/frosty-dev/white-dream-main
 * https://github.com/HippieStation/HippieStation
 * https://github.com/BeeStation/NSV13
+* https://github.com/Baystation12/Baystation12
 
 Repos using 1.1
 
@@ -34,5 +35,4 @@ Repos using 1.0
 Not using at all
 
 * https://github.com/vgstation-coders/vgstation13
-* https://github.com/Baystation12/Baystation12
 * https://github.com/ParadiseSS13/Paradise
