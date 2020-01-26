@@ -14,6 +14,7 @@ DM language updates apply to all components.
 ## dmdoc v? <!-- previous: 1.1.1 -->
 - Add option to disable using the `name` var in the type tree (by spookydonut, #149).
 - Add links to parent vars and procs when documented (#93).
+- Add automatic cross-link syntax (#92).
 
 ## DreamChecker v? <!-- previous: 1.2.0 -->
 - Add configuration option for `final_var` warnings (by spookydonut, #157).
