@@ -1,6 +1,6 @@
-if you dont see yourself on this list ping spookydonut#6995 on discord
+If you don't see yourself on this list, ping spookydonut#6995 on discord.
 
-Repos using 1.2
+Using DreamChecker 1.2
 
 * https://github.com/tgstation/tgstation
 * https://github.com/tgstation/TerraGov-Marine-Corps
@@ -11,7 +11,7 @@ Repos using 1.2
 * https://github.com/BeeStation/NSV13
 * https://github.com/Baystation12/Baystation12
 
-Repos using 1.1
+Using DreamChecker 1.1
 
 * https://github.com/TauCetiStation/TauCetiClassic
 * https://github.com/trollbreeder/trollstation
@@ -24,7 +24,7 @@ Repos using 1.1
 * https://github.com/yogstation13/Yogstation
 * https://github.com/Basedoperator/Bladestation
 
-Repos using 1.0
+Using DreamChecker 1.0
 
 * https://github.com/ss13-nukeops/nostration
 * https://github.com/SandPoot/Sandstorm-bois-ss13
@@ -32,7 +32,13 @@ Repos using 1.0
 * https://github.com/FieryWitherRose/OuterHeavenStation
 * https://github.com/Citadel-Station-13/Citadel-Station-13
 
-Not using at all
+Not using DreamChecker
 
 * https://github.com/vgstation-coders/vgstation13
 * https://github.com/ParadiseSS13/Paradise
+* https://github.com/PolarisSS13/Polaris
+* https://github.com/VOREStation/VOREStation
+
+Not cleaned up for language server use at all
+
+* ?
