@@ -1,0 +1,37 @@
+if you dont see yourself on this list ping spookydonut#6995 on discord
+
+Repos using 1.2
+
+* https://github.com/tgstation/tgstation
+* https://github.com/tgstation/TerraGov-Marine-Corps
+* https://github.com/KeplerStation/KeplerStation
+* https://github.com/WaspStation/WaspStation-1.0
+* https://github.com/frosty-dev/white-dream-main
+* https://github.com/HippieStation/HippieStation
+
+Repos using 1.1
+
+* https://github.com/TauCetiStation/TauCetiClassic
+* https://github.com/trollbreeder/trollstation
+* https://github.com/Trotskystation/Trotskystation
+* https://github.com/SolCorporation/ColonyStation
+* https://github.com/RussStation/RussStation
+* https://github.com/HelixStation/HelixStation
+* https://github.com/Skyrat-SS13/Skyrat-TG
+* https://github.com/BeeStation/NSV13
+* https://github.com/BeeStation/BeeStation-Hornet
+* https://github.com/yogstation13/Yogstation
+* https://github.com/Basedoperator/Bladestation
+
+Repos using 1.0
+
+* https://github.com/ss13-nukeops/nostration
+* https://github.com/SandPoot/Sandstorm-bois-ss13
+* https://github.com/Autisem/CloneStation
+* https://github.com/FieryWitherRose/OuterHeavenStation
+* https://github.com/Citadel-Station-13/Citadel-Station-13
+
+Not using at all
+
+* https://github.com/vgstation-coders/vgstation13
+* https://github.com/Baystation12/Baystation12
