@@ -23,6 +23,7 @@ Using DreamChecker 1.1
 * https://github.com/BeeStation/BeeStation-Hornet
 * https://github.com/yogstation13/Yogstation
 * https://github.com/Basedoperator/Bladestation
+* https://github.com/Nopm/Beat-Station
 
 Using DreamChecker 1.0
 
