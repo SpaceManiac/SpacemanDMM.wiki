@@ -39,6 +39,7 @@ Not using DreamChecker
 * https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
+* https://github.com/Aurorastation/Aurora.3
 
 Not cleaned up for language server use at all
 
