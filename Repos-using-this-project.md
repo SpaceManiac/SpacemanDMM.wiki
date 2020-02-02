@@ -10,6 +10,7 @@ Using DreamChecker 1.2
 * https://github.com/HippieStation/HippieStation
 * https://github.com/BeeStation/NSV13
 * https://github.com/Baystation12/Baystation12
+* https://github.com/GeneriedJenelle/The-World-Server-Redux
 
 Using DreamChecker 1.1
 
