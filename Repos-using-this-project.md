@@ -41,6 +41,7 @@ Not using DreamChecker
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
 * https://github.com/Aurorastation/Aurora.3
+* https://github.com/BoHBranch/BoH-Bay
 
 Not cleaned up for language server use at all
 
