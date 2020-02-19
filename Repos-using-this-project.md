@@ -1,5 +1,7 @@
 If you don't see yourself on this list, ping spookydonut#6995 on discord.
 
+Using DreamChecker 1.3
+
 Using DreamChecker 1.2
 
 * https://github.com/tgstation/tgstation
