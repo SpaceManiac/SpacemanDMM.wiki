@@ -2,9 +2,10 @@ If you don't see yourself on this list, ping spookydonut#6995 on discord.
 
 Using DreamChecker 1.3
 
+* https://github.com/tgstation/tgstation
+
 Using DreamChecker 1.2
 
-* https://github.com/tgstation/tgstation
 * https://github.com/tgstation/TerraGov-Marine-Corps
 * https://github.com/KeplerStation/KeplerStation
 * https://github.com/WaspStation/WaspStation-1.0
