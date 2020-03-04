@@ -8,6 +8,9 @@ DM language updates apply to all components.
 ## dmdoc v? <!-- was 1.2.0 -->
 
 ## DreamChecker v1.4.0 <!-- was 1.3.0 -->
-* Warn on weird values given to built-in set directives #168 - by spookydonut
+- Warn on weird values given to built-in set directives (by spookydonut, #168).
+- Add lints for private/protected vars and procs (by spookydonut, #124).
+- Add should-be-pure & should-not-sleep lints (by spookydonut, #132).
+- Make local vars locally scoped (by spookydonut, #130).
 
 ## DMM-Tools v? <!-- was 1.1.1 -->
