@@ -13,5 +13,6 @@ DM language updates apply to all components.
 - Add should-be-pure & should-not-sleep lints (by spookydonut, #132).
 - Make local vars locally scoped (by spookydonut, #130).
 - Add `filter()` flag checking (by spookydonut, #165).
+- Add basic unreachable code detection (by spookydonut, #123).
 
 ## DMM-Tools v? <!-- was 1.1.1 -->
