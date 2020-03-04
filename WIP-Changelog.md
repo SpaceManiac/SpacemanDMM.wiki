@@ -12,5 +12,6 @@ DM language updates apply to all components.
 - Add lints for private/protected vars and procs (by spookydonut, #124).
 - Add should-be-pure & should-not-sleep lints (by spookydonut, #132).
 - Make local vars locally scoped (by spookydonut, #130).
+- Add `filter()` flag checking (by spookydonut, #165).
 
 ## DMM-Tools v? <!-- was 1.1.1 -->
