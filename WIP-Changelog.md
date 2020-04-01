@@ -2,6 +2,7 @@
 
 ## DM Language
 DM language updates apply to all components.
+- Fix location of do while condition (by spookydonut) 
 
 ## Language Server v? <!-- was 1.2.1 -->
 
