@@ -18,5 +18,6 @@ DM language updates apply to all components.
 - Make local vars locally scoped (by spookydonut, #130).
 - Add `filter()` flag checking (by spookydonut, #165).
 - Add basic unreachable code detection (by spookydonut, #123).
+- Add config options for constant eval condition errors (by spookydonut)
 
 ## DMM-Tools v? <!-- was 1.1.1 -->
