@@ -4,6 +4,7 @@
 DM language updates apply to all components.
 - Fix location of do while condition (by spookydonut) 
 - Update language support to 513.1514 (by spookydonut)
+- Add missing documented and undocumented /icon vars (by spookydonut)
 
 ## Language Server v? <!-- was 1.2.1 -->
 
