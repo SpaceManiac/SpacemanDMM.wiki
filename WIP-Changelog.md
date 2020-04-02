@@ -2,10 +2,10 @@
 
 ## DM Language
 DM language updates apply to all components.
-- Fix location of do while condition (by spookydonut) 
+- Fix location of `do while` condition (by spookydonut) 
 - Update language support to 513.1514 (by spookydonut)
-- Add missing documented and undocumented /icon vars (by spookydonut)
-- Fix case on client/proc/MeasureText() arguments
+- Add missing documented and undocumented `/icon` vars (by spookydonut)
+- Fix case on `client/proc/MeasureText()` arguments
 - Add undocumented parameter `radius` for animate()
 
 ## Language Server v? <!-- was 1.2.1 -->
