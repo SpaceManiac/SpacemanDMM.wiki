@@ -50,3 +50,102 @@ Something is using `set __SETTING__` and __SETTING__ isnt in the byond documenta
 
 ## proc overrides parent, prohibited by __PROCNAME__
 
+## proc never calls parent, required by __PROCNAME__
+
+## possible unreachable code here
+
+This code likely can't be reached because it's after a return or a control structure excludes it
+
+## loop condition is always true / loop condition is always false
+
+## control flow condition is a constant evalutation
+
+## control flow condition is a static term
+
+## call to pure proc __PROCNAME__ discards return value
+
+Since pure procs have no lasting effects, calling one without doing something with the return value is pointless.
+
+## do while terminates without ever reaching condition
+
+The do while loop always calls return/break/continue without it ever being possible to complete a single loop
+
+## unreachable if block, preceeding if/elseif condition(s) are always true
+
+## if condition is always true / if condition is always false
+
+## unreachable else block, preceeding if/elseif condition(s) are always true
+
+## for range loop body is never reached due to invalid range
+
+You have a range loop and have likely done something like an inverted step that prevents the loop ever running
+
+## ambiguous `__BLANK__` on left side of an `in`
+
+You likely have `!something in alist` which is parsed/compiled as `(!something) in alist`, add brackets to fix this -> `!(something in alist)`
+
+The same also applies to `foo && bar in alist` and similar
+
+## undefined var: __VARNAME__
+
+## failed to resolve path __PATH__
+
+A prefab is failing to resolve, this software does not support `.procname` syntax due to lengthy reasoning, in most cases changing it to `.proc/procname` will resolve the issue.  This searches from the current path of the proc upwards.
+
+If that doesn't work you will need to explicitly define where the procpath or similar is, eg `/mob.proc/someproc`
+
+This can also occur when calling `new` with an invalid prefab/path
+
+## undefined proc: __PROCNAME__ on __TYPE__
+
+## proc has no parent: __PROCNAME__
+
+Calling parent `..()` on a parentless proc does nothing.
+
+## no type hint available on implicit new()
+
+This is raised when you call `new` with no type provided and no typehint on the var is provided either, for example `var/foo = new`
+
+## couldn't find __TYPE__/proc/New
+
+This occurs when using `new` on a type and that type for some reason does not have a `/New()` proc, excluding `/list`
+
+Mostly applies to built-in types that don't inherit from `/datum`
+
+## field __VARNAME__ on __TYPE__ is declared as private
+
+## field __VARNAME__ on __TYPE__ is declared as protected
+
+## undefined field: __VARNAME on __TYPE__
+
+## field access requires static type: __VARNAME__/__PROCNAME__
+
+This is a type safety check to avoid the careless/silent use of `:` (runtime search operator) over `.` (compile time search operator)
+
+In certain situations even when you use `.`, byond will silently use `:`
+```
+// 1
+foo.field // this uses .
+// 2
+proc/foo()
+    return new /a/type
+[...]
+foo().field // this uses :
+// 3
+var/list/foo = list(new /a/type)
+[...]
+foo[1].field // this uses :
+```
+
+So dreamchecker will raise a warning where it cannot find type information on the thing you are trying to access a var/proc on.  It will give you a link to the var/proc definition so you can explicitly provide a typehint.
+
+So to fix the above examples you could do the following;
+
+```
+// 2
+proc/foo()
+    set SpacemanDMM_return_type = /a/type // see dreamchecker readme for a macro
+
+// 3
+var/list/a/type/foo = list(new /a/type)
+```
