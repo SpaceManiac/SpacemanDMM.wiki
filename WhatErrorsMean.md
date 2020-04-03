@@ -230,3 +230,27 @@ You also need to step your indentation one multiple at a time, you can't go from
 ## still skipping comments at end of file
 
 Reached the end of the file with an unclosed `/*`, check for a missing `*/`
+
+## precision loss of integer constant: \"{}\" to {}
+
+## bad base-{} integer \"{}\": {}
+
+## bad float \"{}\": {}
+
+## unterminated resource literal
+
+## unterminated string literal
+
+## unterminated raw string
+
+## unterminated raw string terminator
+
+## empty raw string terminator
+
+## illegal byte 0x{:x}
+
+# Object Tree
+
+## not allowed to change {}/parent_type
+
+## bad parent_type: {}
