@@ -116,9 +116,9 @@ Mostly applies to built-in types that don't inherit from `/datum`
 
 ## field __VARNAME__ on __TYPE__ is declared as protected
 
-## undefined field: __VARNAME on __TYPE__
+## undefined field: __VARNAME__ on __TYPE__
 
-## field access requires static type: __VARNAME__/__PROCNAME__
+## field access requires static type: __VARNAME__ / proc call requires static type: __PROCNAME__
 
 This is a type safety check to avoid the careless/silent use of `:` (runtime search operator) over `.` (compile time search operator)
 
@@ -149,3 +149,84 @@ proc/foo()
 // 3
 var/list/a/type/foo = list(new /a/type)
 ```
+
+## __PROCNAME1__ attempting to call private proc __PROCNAME1__, types do not match
+
+## __PROCNAME1__ attempting to call protected proc __PROCNAME2__
+
+## undefined proc: __PROCNAME__ on __TYPE__
+
+## Attempting ++/-- on a __TYPE__ which does not overload ++/--
+
+If you don't overload ++/-- on a type by doing eg `/a/type/proc/operator++()` then using ++/-- on a var of that type will change the reference to 1/-1 which is likely a massive bug.
+
+This can also trigger if you provide a typehint on a list where you shouldn't.  If only the key for that list is of the type, then it doesn't need that typehinted for that list.
+
+# Filters
+## filter(type=\"{}\") '{}' parameter must have one value, found bitwise OR
+
+Some filter parameters can't have more than one flag at a time.
+
+## filter() flag fields cannot have unary ops
+
+## filter(type=\"{}\") called with invalid '{}' flag '{}'
+
+Check the dm reference to make sure you are using the right flags with the right filter.
+
+## filter(type=\"{}\") called with invalid '{}' value '{:?}'
+
+You can't set some filters' flag type var to 0
+
+## filter(type=\"{}\"), extremely invalid value passed to '{}' field
+
+This is a catch-all error, please let spookydonut#6995 on discord know if you get this and provide examples
+
+## filter() called without mandatory keyword parameter 'type'
+
+## filter() called with non-string type keyword parameter value '{:?}'
+
+## filter() called with invalid type keyword parameter value '{}'
+
+## filter(type=\"{}\") called with invalid keyword parameter '{}'
+
+
+
+# Proc arguments
+
+## bad keyword argument __ARGNAME__ to __PROCNAME__
+
+You are trying to use a keyword argument that doesn't exist, for example;
+```
+/proc/foo(one, two)
+[...]
+foo(three=3)
+```
+
+This can also occur if the keyword argument is defined on an override of that proc, but not where that override would be used, for example;
+```
+/mob/proc/foo(one, two)
+
+/mob/proc/test()
+    foo(three=3)
+
+/mob/living/foo(one, two, three)
+```
+To fix this, add the missing keyword argument to that proc.
+
+## proc called with non-kwargs after kwargs: __PROCNAME__()
+
+You can't use positional arguments after keyword arguments, `foo(three=3, 2)`.  This will compile but will runtime.
+
+# Parsing
+
+## inconsistent indentation: {} % {} != 0
+
+Your indentation needs to be a multiple of the first indent encountered, so if you first indent with 2 spaces all further indentation for that proc needs to be a multiple of 2, 5 spaces would result in this error
+
+## inconsistent multiple indentation: {} > 1
+
+You also need to step your indentation one multiple at a time, you can't go from 2 space to 6 spaces.
+
+## still skipping comments at end of file
+
+Reached the end of the file with an unclosed `/*`, check for a missing `*/`
