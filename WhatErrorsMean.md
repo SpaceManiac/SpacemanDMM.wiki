@@ -249,8 +249,112 @@ Reached the end of the file with an unclosed `/*`, check for a missing `*/`
 
 ## illegal byte 0x{:x}
 
+## got EOF, expected one of: {}
+
+## got '{}', expected one of: {}
+
+## path started by '{}', should be unprefixed
+
+## path has no effect
+
+## path separated by '{}', should be '/'
+
+## nested absolute path: {} inside {}
+
+## relatively pathed type defined here
+
+## relatively pathed proc defined here
+
+## 'var/' is unnecessary here
+
+You don't need to use `var/` in proc arguments
+
+## 'static/' has no effect here
+
+static does nothing in proc arguments
+
+## for-list must start with variable
+
+## for-in-list must start with variable
+
+## switch case cannot be empty
+
+## 'var' must be followed by a name
+
+## var/tmp has no effect here
+
+## var/SpacemanDMM_final has no effect here
+
+## var/SpacemanDMM_private has no effect here
+
+## var/SpacemanDMM_protected has no effect here
+
+## 'as' clause has no effect on local variables
+
+## missing else arm of conditional operator should be replaced with 'null'
+
+ternary
+
+## bad `locate(X in Y)`, should be `locate(X) in Y`
+
+## bad 'locate(x, y, z) in'
+
+## '()' should be replaced with 'null'
+
+empty ()
+
+## duplicate #include {:?}
+
+## macro {:?} used immediately before being {}:\n\https://secure.byond.com/forum/?post=2072419
+
+## only the last parameter of a macro may be variadic
+
+## malformed macro parameters, expected name
+
+## malformed macro parameters, expected comma
+
+## macro redefined: {}
+
+## macro undefined while not defined: {}
+
+## expanding {:?} would exceed max recursion depth of {} levels
+
+## can't stringify non-argument ident {:?}
+
+
+
+# input()
+
+## 'as' clause should precede 'in' clause, and is being ignored
+
+## bad input type: '{}'
+
+
+
 # Object Tree
 
 ## not allowed to change {}/parent_type
 
 ## bad parent_type: {}
+
+## bad parent type for {}: {}
+
+## proc looks like a var
+
+## duplicate definition of {}/{}
+
+## override of {}/{} precedes definition
+
+DM really does reorder the declaration to appear before the override,
+but only when a `/proc` block appeared somewhere prior to the
+override. http://www.byond.com/forum/post/2441385
+Correctly implementing the "existence of a /proc block" check would
+be too onerous, so let's assume the user wrote something that they
+expect DM to compile.
+
+## var must have a name / proc must have a name
+
+## var looks like a proc
+
+## proc name must be a single identifier (spurious {:?})
+
