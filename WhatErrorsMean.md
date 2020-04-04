@@ -190,9 +190,9 @@ var/list/a/type/foo = list(new /a/type)
 ```
 
 
-## undefined proc: __PROCNAME__ on __TYPE__
+### undefined proc: __PROCNAME__ on __TYPE__
 
-## Attempting ++/-- on a __TYPE__ which does not overload ++/--
+### Attempting ++/-- on a __TYPE__ which does not overload ++/--
 
 If you don't overload ++/-- on a type by doing eg `/a/type/proc/operator++()` then using ++/-- on a var of that type will change the reference to 1/-1 which is likely a massive bug.
 
