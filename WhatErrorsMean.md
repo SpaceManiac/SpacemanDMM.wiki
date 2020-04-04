@@ -1,32 +1,51 @@
 This is a page for explaining what various errors mean in more depth
 
-## unknown linter setting __SOMETHING__
+# Lint directives
+
+## General
+
+### unknown linter setting __SOMETHING__
 
 You're using a `set SpacemanDMM_SOMETHING = 1` directive that either doesn't exist or only exists in a newer version of SpacemanDMM.
 
-## Can't define procs __BLANK__ outside their initial definition
+### Can't define procs __BLANK__ outside their initial definition
 
 The __BLANK__ directive is only supported in the base/root definition of a proc and you're trying to do it in a child/override of the proc.
 
-## __PROCNAME__ sets SpacemanDMM_should_not_sleep but also sets waitfor = 0
+## should not sleep
+
+### __PROCNAME__ sets SpacemanDMM_should_not_sleep but also sets waitfor = 0
 
 Should not sleep procs are meant to not use any blocking calls, but using `set waitfor = 0` is intended for procs that do use blocking calls, these two things are not compatible.
 
-## __PROCNAME__ sets SpacemanDMM_should_not_sleep but calls blocking built-in(s)
+### __PROCNAME__ sets SpacemanDMM_should_not_sleep but calls blocking built-in(s)
 
 Fairly straight forward, should not sleep procs aren't allowed to call blocking built-ins such as sleep() or input(), it will list where and what is called that are considering blocking calls.
 
-## __PROCNAME__ sets SpacemanDMM_should_not_sleep but calls blocking proc {}
+### __PROCNAME__ sets SpacemanDMM_should_not_sleep but calls blocking proc {}
 
 Similar to the previous one except this is where the proc calls a user-defined proc that fails the above test.
 
-## __PROCNAME__ does impure operations
+## should be pure
+
+### __PROCNAME__ does impure operations
 
 This proc does something that has a lasting effect such as setting non-local vars or sending user output, it will list where each purity-breaking operation is.
 
-## __PROCNAME__ sets SpacemanDMM_should_be_pure but calls a {} that does impure operations
+### __PROCNAME__ sets SpacemanDMM_should_be_pure but calls a {} that does impure operations
 
 As above, calling a user-defined proc that breaks purity.
+
+### call to pure proc __PROCNAME__ discards return value
+
+Since pure procs have no lasting effects, calling one without doing something with the return value is pointless.
+
+## private/protected
+
+### field __VARNAME__ on __TYPE__ is declared as private
+
+### field __VARNAME__ on __TYPE__ is declared as protected
+
 
 ## unknown setting __SETTING__
 
@@ -62,9 +81,6 @@ This code likely can't be reached because it's after a return or a control struc
 
 ## control flow condition is a static term
 
-## call to pure proc __PROCNAME__ discards return value
-
-Since pure procs have no lasting effects, calling one without doing something with the return value is pointless.
 
 ## do while terminates without ever reaching condition
 
@@ -111,10 +127,6 @@ This is raised when you call `new` with no type provided and no typehint on the 
 This occurs when using `new` on a type and that type for some reason does not have a `/New()` proc, excluding `/list`
 
 Mostly applies to built-in types that don't inherit from `/datum`
-
-## field __VARNAME__ on __TYPE__ is declared as private
-
-## field __VARNAME__ on __TYPE__ is declared as protected
 
 ## undefined field: __VARNAME__ on __TYPE__
 
