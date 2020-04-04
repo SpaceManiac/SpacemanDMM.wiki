@@ -229,11 +229,11 @@ This is a catch-all error, please let spookydonut#6995 on discord know if you ge
 
 ### filter(type=\"{}\") called with invalid keyword parameter '{}'
 
-
+***
 
 # Proc arguments
 
-## bad keyword argument __ARGNAME__ to __PROCNAME__
+### bad keyword argument __ARGNAME__ to __PROCNAME__
 
 You are trying to use a keyword argument that doesn't exist, for example;
 ```
@@ -253,137 +253,138 @@ This can also occur if the keyword argument is defined on an override of that pr
 ```
 To fix this, add the missing keyword argument to that proc.
 
-## proc called with non-kwargs after kwargs: __PROCNAME__()
+### proc called with non-kwargs after kwargs: __PROCNAME__()
 
 You can't use positional arguments after keyword arguments, `foo(three=3, 2)`.  This will compile but will runtime.
 
+***
+
 # Parsing
 
-## inconsistent indentation: {} % {} != 0
+### inconsistent indentation: {} % {} != 0
 
 Your indentation needs to be a multiple of the first indent encountered, so if you first indent with 2 spaces all further indentation for that proc needs to be a multiple of 2, 5 spaces would result in this error
 
-## inconsistent multiple indentation: {} > 1
+### inconsistent multiple indentation: {} > 1
 
 You also need to step your indentation one multiple at a time, you can't go from 2 space to 6 spaces.
 
-## still skipping comments at end of file
+### still skipping comments at end of file
 
 Reached the end of the file with an unclosed `/*`, check for a missing `*/`
 
-## precision loss of integer constant: \"{}\" to {}
+### precision loss of integer constant: \"{}\" to {}
 
-## bad base-{} integer \"{}\": {}
+### bad base-{} integer \"{}\": {}
 
-## bad float \"{}\": {}
+### bad float \"{}\": {}
 
-## unterminated resource literal
+### unterminated resource literal
 
-## unterminated string literal
+### unterminated string literal
 
-## unterminated raw string
+### unterminated raw string
 
-## unterminated raw string terminator
+### unterminated raw string terminator
 
-## empty raw string terminator
+### empty raw string terminator
 
-## illegal byte 0x{:x}
+### illegal byte 0x{:x}
 
-## got EOF, expected one of: {}
+### got EOF, expected one of: {}
 
-## got '{}', expected one of: {}
+### got '{}', expected one of: {}
 
-## path started by '{}', should be unprefixed
+### path started by '{}', should be unprefixed
 
-## path has no effect
+### path has no effect
 
-## path separated by '{}', should be '/'
+### path separated by '{}', should be '/'
 
-## nested absolute path: {} inside {}
+### nested absolute path: {} inside {}
 
-## relatively pathed type defined here
+### relatively pathed type defined here
 
-## relatively pathed proc defined here
+### relatively pathed proc defined here
 
-## 'var/' is unnecessary here
+### 'var/' is unnecessary here
 
 You don't need to use `var/` in proc arguments
 
-## 'static/' has no effect here
+### 'static/' has no effect here
 
 static does nothing in proc arguments
 
-## for-list must start with variable
+### for-list must start with variable
 
-## for-in-list must start with variable
+### for-in-list must start with variable
 
-## switch case cannot be empty
+### switch case cannot be empty
 
-## 'var' must be followed by a name
+### 'var' must be followed by a name
 
-## var/tmp has no effect here
+### var/tmp has no effect here
 
-## var/SpacemanDMM_final has no effect here
+### var/SpacemanDMM_final has no effect here
 
-## var/SpacemanDMM_private has no effect here
+### var/SpacemanDMM_private has no effect here
 
-## var/SpacemanDMM_protected has no effect here
+### var/SpacemanDMM_protected has no effect here
 
-## 'as' clause has no effect on local variables
+### 'as' clause has no effect on local variables
 
-## missing else arm of conditional operator should be replaced with 'null'
+### missing else arm of conditional operator should be replaced with 'null'
 
-ternary
+applies to ternary where you don't have anything after the `:`
 
-## bad `locate(X in Y)`, should be `locate(X) in Y`
+### bad `locate(X in Y)`, should be `locate(X) in Y` / bad 'locate(x, y, z) in'
+`locate()` does weird/wrong things if you do this
 
-## bad 'locate(x, y, z) in'
-
-## '()' should be replaced with 'null'
+### '()' should be replaced with 'null'
 
 empty ()
 
-## duplicate #include {:?}
+### duplicate #include {:?}
 
-## macro {:?} used immediately before being {}:\n\https://secure.byond.com/forum/?post=2072419
+### macro {:?} used immediately before being {}:\n\https://secure.byond.com/forum/?post=2072419
 
-## only the last parameter of a macro may be variadic
+### only the last parameter of a macro may be variadic
 
-## malformed macro parameters, expected name
+### malformed macro parameters, expected name
 
-## malformed macro parameters, expected comma
+### malformed macro parameters, expected comma
 
-## macro redefined: {}
+### macro redefined: {}
 
-## macro undefined while not defined: {}
+### macro undefined while not defined: {}
 
-## expanding {:?} would exceed max recursion depth of {} levels
+### expanding {:?} would exceed max recursion depth of {} levels
 
-## can't stringify non-argument ident {:?}
+### can't stringify non-argument ident {:?}
 
-
+***
 
 # input()
 
-## 'as' clause should precede 'in' clause, and is being ignored
+### 'as' clause should precede 'in' clause, and is being ignored
 
-## bad input type: '{}'
+### bad input type: '{}'
 
-
+***
 
 # Object Tree
 
-## not allowed to change {}/parent_type
+### not allowed to change {}/parent_type
 
-## bad parent_type: {}
+### bad parent_type: {}
 
-## bad parent type for {}: {}
+### bad parent type for {}: {}
 
-## proc looks like a var
+### proc looks like a var
 
-## duplicate definition of {}/{}
+### duplicate definition of {}/{}
 
-## override of {}/{} precedes definition
+### override of {}/{} precedes definition
 
 DM really does reorder the declaration to appear before the override,
 but only when a `/proc` block appeared somewhere prior to the
@@ -392,9 +393,9 @@ Correctly implementing the "existence of a /proc block" check would
 be too onerous, so let's assume the user wrote something that they
 expect DM to compile.
 
-## var must have a name / proc must have a name
+### var must have a name / proc must have a name
 
-## var looks like a proc
+### var looks like a proc
 
-## proc name must be a single identifier (spurious {:?})
+### proc name must be a single identifier (spurious {:?})
 
