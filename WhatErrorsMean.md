@@ -54,30 +54,51 @@ Since pure procs have no lasting effects, calling one without doing something wi
 
 ### field __VARNAME__ on __TYPE__ is declared as protected
 
+### __TYPE__ overrides private var __VARNAME__
 
-## unknown setting __SETTING__
+### proc overrides private parent, prohibited by __PROCNAME__
+
+### __PROCNAME1__ attempting to call private proc __PROCNAME1__, types do not match
+
+### __PROCNAME1__ attempting to call protected proc __PROCNAME2__
+
+
+***
+
+## should not override / final
+
+### __TYPE__ overrides final var __VARNAME__
+
+### proc overrides parent, prohibited by __PROCNAME__
+
+***
+
+## should call parent
+
+### proc never calls parent, required by __PROCNAME__
+
+***
+
+## proc settings
+
+### unknown setting __SETTING__
 
 Something is using `set __SETTING__` and __SETTING__ isnt in the byond documentation.
 
-## set __SETTING__ must be 0/1/TRUE/FALSE
+### set __SETTING__ must be 0/1/TRUE/FALSE
 
-## set __SETTING__ must have a string value
+### set __SETTING__ must have a string value
 
-## set invisibility must be 0-100
+### set invisibility must be 0-100
 
 ## an override of __PROCNAME__ is missing keyword args / __NUM__ overrides of __PROCNAME__ are missing keyword args
 
 ## __TYPE__ redeclares var __VARNAME__
 
-## __TYPE__ overrides final var __VARNAME__
 
-## __TYPE__ overrides private var __VARNAME__
 
-## proc overrides private parent, prohibited by __PROCNAME__
 
-## proc overrides parent, prohibited by __PROCNAME__
 
-## proc never calls parent, required by __PROCNAME__
 
 ## possible unreachable code here
 
@@ -170,9 +191,6 @@ proc/foo()
 var/list/a/type/foo = list(new /a/type)
 ```
 
-## __PROCNAME1__ attempting to call private proc __PROCNAME1__, types do not match
-
-## __PROCNAME1__ attempting to call protected proc __PROCNAME2__
 
 ## undefined proc: __PROCNAME__ on __TYPE__
 
@@ -182,32 +200,34 @@ If you don't overload ++/-- on a type by doing eg `/a/type/proc/operator++()` th
 
 This can also trigger if you provide a typehint on a list where you shouldn't.  If only the key for that list is of the type, then it doesn't need that typehinted for that list.
 
+***
+
 # Filters
-## filter(type=\"{}\") '{}' parameter must have one value, found bitwise OR
+### filter(type=\"{}\") '{}' parameter must have one value, found bitwise OR
 
 Some filter parameters can't have more than one flag at a time.
 
-## filter() flag fields cannot have unary ops
+### filter() flag fields cannot have unary ops
 
-## filter(type=\"{}\") called with invalid '{}' flag '{}'
+### filter(type=\"{}\") called with invalid '{}' flag '{}'
 
 Check the dm reference to make sure you are using the right flags with the right filter.
 
-## filter(type=\"{}\") called with invalid '{}' value '{:?}'
+### filter(type=\"{}\") called with invalid '{}' value '{:?}'
 
 You can't set some filters' flag type var to 0
 
-## filter(type=\"{}\"), extremely invalid value passed to '{}' field
+### filter(type=\"{}\"), extremely invalid value passed to '{}' field
 
 This is a catch-all error, please let spookydonut#6995 on discord know if you get this and provide examples
 
-## filter() called without mandatory keyword parameter 'type'
+### filter() called without mandatory keyword parameter 'type'
 
-## filter() called with non-string type keyword parameter value '{:?}'
+### filter() called with non-string type keyword parameter value '{:?}'
 
-## filter() called with invalid type keyword parameter value '{}'
+### filter() called with invalid type keyword parameter value '{}'
 
-## filter(type=\"{}\") called with invalid keyword parameter '{}'
+### filter(type=\"{}\") called with invalid keyword parameter '{}'
 
 
 
