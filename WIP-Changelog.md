@@ -7,7 +7,6 @@ DM language updates apply to all components.
 - Add missing documented and undocumented `/icon` vars (by spookydonut).
 - Fix case on `client/proc/MeasureText()` arguments (by spookydonut).
 - Add undocumented parameter `radius` for animate() (by spookydonut).
-- Add typehint to vis_locs var (by spookydonut).
 - Fix locations for if else arm and switch if arms (by spookydonut, #173).
 
 ## Language Server v? <!-- was 1.2.1 -->
