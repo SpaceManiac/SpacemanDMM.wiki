@@ -291,6 +291,8 @@ Reached the end of the file with an unclosed `/*`, check for a missing `*/`
 
 ### illegal byte 0x{:x}
 
+if you write a character that can't be part of a token eg `0x$1`
+
 ### got EOF, expected one of: {}
 
 ### got '{}', expected one of: {}
