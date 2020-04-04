@@ -2,6 +2,8 @@ This is a page for explaining what various errors mean in more depth
 
 # Lint directives
 
+***
+
 ## General
 
 ### unknown linter setting __SOMETHING__
@@ -11,6 +13,8 @@ You're using a `set SpacemanDMM_SOMETHING = 1` directive that either doesn't exi
 ### Can't define procs __BLANK__ outside their initial definition
 
 The __BLANK__ directive is only supported in the base/root definition of a proc and you're trying to do it in a child/override of the proc.
+
+***
 
 ## should not sleep
 
@@ -26,6 +30,8 @@ Fairly straight forward, should not sleep procs aren't allowed to call blocking 
 
 Similar to the previous one except this is where the proc calls a user-defined proc that fails the above test.
 
+***
+
 ## should be pure
 
 ### __PROCNAME__ does impure operations
@@ -39,6 +45,8 @@ As above, calling a user-defined proc that breaks purity.
 ### call to pure proc __PROCNAME__ discards return value
 
 Since pure procs have no lasting effects, calling one without doing something with the return value is pointless.
+
+***
 
 ## private/protected
 
