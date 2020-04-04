@@ -91,49 +91,47 @@ Something is using `set __SETTING__` and __SETTING__ isnt in the byond documenta
 
 ### set invisibility must be 0-100
 
-## an override of __PROCNAME__ is missing keyword args / __NUM__ overrides of __PROCNAME__ are missing keyword args
+***
 
-## __TYPE__ redeclares var __VARNAME__
+# Unreachable code detection
 
-
-
-
-
-
-## possible unreachable code here
+### possible unreachable code here
 
 This code likely can't be reached because it's after a return or a control structure excludes it
 
-## loop condition is always true / loop condition is always false
+### loop condition is always true / loop condition is always false
 
-## control flow condition is a constant evalutation
+### control flow condition is a constant evalutation
 
-## control flow condition is a static term
+### control flow condition is a static term
 
-
-## do while terminates without ever reaching condition
+### do while terminates without ever reaching condition
 
 The do while loop always calls return/break/continue without it ever being possible to complete a single loop
 
-## unreachable if block, preceeding if/elseif condition(s) are always true
+### unreachable if block, preceeding if/elseif condition(s) are always true
 
-## if condition is always true / if condition is always false
+### if condition is always true / if condition is always false
 
-## unreachable else block, preceeding if/elseif condition(s) are always true
+### unreachable else block, preceeding if/elseif condition(s) are always true
 
-## for range loop body is never reached due to invalid range
+### for range loop body is never reached due to invalid range
 
 You have a range loop and have likely done something like an inverted step that prevents the loop ever running
 
-## ambiguous `__BLANK__` on left side of an `in`
+***
+
+# dreamchecker
+
+### ambiguous `__BLANK__` on left side of an `in`
 
 You likely have `!something in alist` which is parsed/compiled as `(!something) in alist`, add brackets to fix this -> `!(something in alist)`
 
 The same also applies to `foo && bar in alist` and similar
 
-## undefined var: __VARNAME__
+### undefined var: __VARNAME__
 
-## failed to resolve path __PATH__
+### failed to resolve path __PATH__
 
 A prefab is failing to resolve, this software does not support `.procname` syntax due to lengthy reasoning, in most cases changing it to `.proc/procname` will resolve the issue.  This searches from the current path of the proc upwards.
 
@@ -141,25 +139,25 @@ If that doesn't work you will need to explicitly define where the procpath or si
 
 This can also occur when calling `new` with an invalid prefab/path
 
-## undefined proc: __PROCNAME__ on __TYPE__
+### undefined proc: __PROCNAME__ on __TYPE__
 
-## proc has no parent: __PROCNAME__
+### proc has no parent: __PROCNAME__
 
 Calling parent `..()` on a parentless proc does nothing.
 
-## no type hint available on implicit new()
+### no type hint available on implicit new()
 
 This is raised when you call `new` with no type provided and no typehint on the var is provided either, for example `var/foo = new`
 
-## couldn't find __TYPE__/proc/New
+### couldn't find __TYPE__/proc/New
 
 This occurs when using `new` on a type and that type for some reason does not have a `/New()` proc, excluding `/list`
 
 Mostly applies to built-in types that don't inherit from `/datum`
 
-## undefined field: __VARNAME__ on __TYPE__
+### undefined field: __VARNAME__ on __TYPE__
 
-## field access requires static type: __VARNAME__ / proc call requires static type: __PROCNAME__
+### field access requires static type: __VARNAME__ / proc call requires static type: __PROCNAME__
 
 This is a type safety check to avoid the careless/silent use of `:` (runtime search operator) over `.` (compile time search operator)
 
@@ -256,6 +254,8 @@ To fix this, add the missing keyword argument to that proc.
 ### proc called with non-kwargs after kwargs: __PROCNAME__()
 
 You can't use positional arguments after keyword arguments, `foo(three=3, 2)`.  This will compile but will runtime.
+
+### an override of __PROCNAME__ is missing keyword args / __NUM__ overrides of __PROCNAME__ are missing keyword args
 
 ***
 
@@ -373,6 +373,8 @@ empty ()
 ***
 
 # Object Tree
+
+### __TYPE__ redeclares var __VARNAME__
 
 ### not allowed to change {}/parent_type
 
