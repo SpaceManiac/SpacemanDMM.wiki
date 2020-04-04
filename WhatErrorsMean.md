@@ -176,7 +176,7 @@ var/list/foo = list(new /a/type)
 foo[1].field // this uses :
 ```
 
-So dreamchecker will raise a warning where it cannot find type information on the thing you are trying to access a var/proc on.  It will give you a link to the var/proc definition so you can explicitly provide a typehint.
+So dreamchecker will raise a warning where it cannot find type information on the thing you are trying to access a var/proc on.  It will give you a link to the var/proc definition so you can explicitly provide a typehint. eg `add a type annotation after /list here`
 
 So to fix the above examples you could do the following;
 
