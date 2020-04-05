@@ -44,7 +44,6 @@ Using DreamChecker 1.0
 Not using DreamChecker
 
 * https://github.com/goonstation/goonstation
-* https://github.com/vgstation-coders/vgstation13
 * https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
@@ -52,6 +51,7 @@ Not using DreamChecker
 
 Not cleaned up for language server use at all
 
+* https://github.com/vgstation-coders/vgstation13
 * https://github.com/BurgerLUA/burgerstation
 * https://github.com/SunsetStation/SunsetStation
 * https://github.com/ekcja/duda37master
