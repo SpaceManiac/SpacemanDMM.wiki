@@ -23,6 +23,7 @@ Using DreamChecker 1.2
 
 * https://github.com/RussStation/RussStation
 * https://github.com/nuke-ops/ss13-nostration
+* https://github.com/austation/austation
 
 Using DreamChecker 1.1
 
