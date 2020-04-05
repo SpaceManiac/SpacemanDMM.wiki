@@ -5,6 +5,7 @@ Using DreamChecker 1.4
 * https://github.com/tgstation/tgstation
 * https://github.com/tgstation/TerraGov-Marine-Corps
 * https://github.com/WaspStation/WaspStation-1.0
+* https://github.com/goonstation/goonstation
 
 Using DreamChecker 1.3
 
@@ -43,7 +44,6 @@ Using DreamChecker 1.0
 
 Not using DreamChecker
 
-* https://github.com/goonstation/goonstation
 * https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
