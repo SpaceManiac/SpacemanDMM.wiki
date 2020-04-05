@@ -12,6 +12,8 @@ Using DreamChecker 1.3
 * https://github.com/HippieStation/HippieStation
 * https://github.com/GeneriedJenelle/The-World-Server-Redux
 * https://github.com/Nopm/Beat-Station
+* https://github.com/SandPoot/Sandstorm-bois-ss13
+* https://github.com/Citadel-Station-13/Citadel-Station-13
 
 Using DreamChecker 1.2
 
@@ -33,11 +35,8 @@ Using DreamChecker 1.1
 
 Using DreamChecker 1.0
 
-* https://github.com/ss13-nukeops/nostration
-* https://github.com/SandPoot/Sandstorm-bois-ss13
 * https://github.com/Autisem/CloneStation
 * https://github.com/FieryWitherRose/OuterHeavenStation
-* https://github.com/Citadel-Station-13/Citadel-Station-13
 
 Not using DreamChecker
 
