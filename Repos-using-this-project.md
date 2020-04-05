@@ -54,3 +54,4 @@ Not cleaned up for language server use at all
 
 * https://github.com/BurgerLUA/burgerstation
 * https://github.com/SunsetStation/SunsetStation
+* https://github.com/ekcja/duda37master
