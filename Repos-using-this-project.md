@@ -21,6 +21,7 @@ Using DreamChecker 1.2
 * https://github.com/BeeStation/NSV13
 * https://github.com/Baystation12/Baystation12
 * https://github.com/RussStation/RussStation
+* https://github.com/nuke-ops/ss13-nostration
 
 Using DreamChecker 1.1
 
