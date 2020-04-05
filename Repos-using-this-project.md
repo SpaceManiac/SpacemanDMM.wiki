@@ -41,6 +41,7 @@ Using DreamChecker 1.0
 
 Not using DreamChecker
 
+* https://github.com/goonstation/goonstation
 * https://github.com/vgstation-coders/vgstation13
 * https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
