@@ -32,6 +32,7 @@ Using DreamChecker 1.1
 * https://github.com/BeeStation/BeeStation-Hornet
 * https://github.com/yogstation13/Yogstation
 * https://github.com/Basedoperator/Bladestation
+* https://github.com/Aurorastation/Aurora.3
 
 Using DreamChecker 1.0
 
@@ -44,7 +45,6 @@ Not using DreamChecker
 * https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
-* https://github.com/Aurorastation/Aurora.3
 * https://github.com/BoHBranch/BoH-Bay
 
 Not cleaned up for language server use at all
