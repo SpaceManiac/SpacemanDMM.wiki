@@ -11,7 +11,6 @@ Using DreamChecker 1.3
 
 Using DreamChecker 1.2
 
-* https://github.com/KeplerStation/KeplerStation
 * https://github.com/WaspStation/WaspStation-1.0
 * https://github.com/frosty-dev/white-dream-main
 * https://github.com/HippieStation/HippieStation
