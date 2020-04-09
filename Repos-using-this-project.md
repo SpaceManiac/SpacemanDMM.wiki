@@ -11,6 +11,7 @@ Using DreamChecker 1.4
 * https://github.com/Nopm/Beat-Station
 * https://github.com/spacepunch13/fpstation
 * https://github.com/Baystation12/Baystation12
+* https://github.com/BeeStation/BeeStation-Hornet
 * https://github.com/BeeStation/NSV13
 * https://github.com/NebulaSS13/Nebula
 
@@ -34,7 +35,6 @@ Using DreamChecker 1.1
 * https://github.com/SolCorporation/ColonyStation
 * https://github.com/HelixStation/HelixStation
 * https://github.com/Skyrat-SS13/Skyrat-TG
-* https://github.com/BeeStation/BeeStation-Hornet
 * https://github.com/yogstation13/Yogstation
 * https://github.com/Basedoperator/Bladestation
 * https://github.com/Aurorastation/Aurora.3
