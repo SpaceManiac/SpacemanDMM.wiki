@@ -23,7 +23,6 @@ Using DreamChecker 1.2
 
 Using DreamChecker 1.1
 
-* https://github.com/trollbreeder/trollstation
 * https://github.com/Trotskystation/Trotskystation
 * https://github.com/SolCorporation/ColonyStation
 * https://github.com/HelixStation/HelixStation
@@ -54,6 +53,7 @@ Not cleaned up for language server use at all
 
 Repos without travis
 
+* https://github.com/trollbreeder/trollstation
 * https://github.com/austation/austation
 * https://github.com/GeneriedJenelle/The-World-Server-Redux
 * https://github.com/SandPoot/Sandstorm-bois-ss13
