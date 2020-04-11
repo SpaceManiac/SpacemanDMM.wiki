@@ -23,7 +23,6 @@ Using DreamChecker 1.2
 
 * https://github.com/RussStation/RussStation
 * https://github.com/nuke-ops/ss13-nostration
-* https://github.com/austation/austation
 
 Using DreamChecker 1.1
 
@@ -59,5 +58,6 @@ Not cleaned up for language server use at all
 
 Repos without travis
 
+* https://github.com/austation/austation
 * https://github.com/GeneriedJenelle/The-World-Server-Redux
 * https://github.com/SandPoot/Sandstorm-bois-ss13
