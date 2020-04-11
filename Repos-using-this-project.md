@@ -17,8 +17,6 @@ Using DreamChecker 1.4
 
 Using DreamChecker 1.3
 
-* https://github.com/GeneriedJenelle/The-World-Server-Redux
-* https://github.com/SandPoot/Sandstorm-bois-ss13
 * https://github.com/Citadel-Station-13/Citadel-Station-13
 
 Using DreamChecker 1.2
@@ -58,3 +56,8 @@ Not cleaned up for language server use at all
 * https://github.com/SunsetStation/SunsetStation
 * https://github.com/ekcja/duda37master
 * https://github.com/discordia-space/CEV-Eris
+
+Repos without travis
+
+* https://github.com/GeneriedJenelle/The-World-Server-Redux
+* https://github.com/SandPoot/Sandstorm-bois-ss13
