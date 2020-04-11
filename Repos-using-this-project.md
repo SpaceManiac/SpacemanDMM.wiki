@@ -15,18 +15,14 @@ Using DreamChecker 1.4
 * https://github.com/BeeStation/NSV13
 * https://github.com/NebulaSS13/Nebula
 * https://github.com/Citadel-Station-13/Citadel-Station-13
+* https://github.com/TauCetiStation/TauCetiClassic
 
 Using DreamChecker 1.3
 
-
-
 Using DreamChecker 1.2
-
-
 
 Using DreamChecker 1.1
 
-* https://github.com/TauCetiStation/TauCetiClassic
 * https://github.com/trollbreeder/trollstation
 * https://github.com/Trotskystation/Trotskystation
 * https://github.com/SolCorporation/ColonyStation
