@@ -22,7 +22,6 @@ Using DreamChecker 1.3
 
 Using DreamChecker 1.2
 
-* https://github.com/RussStation/RussStation
 * https://github.com/nuke-ops/ss13-nostration
 
 Using DreamChecker 1.1
@@ -62,3 +61,4 @@ Repos without travis
 * https://github.com/austation/austation
 * https://github.com/GeneriedJenelle/The-World-Server-Redux
 * https://github.com/SandPoot/Sandstorm-bois-ss13
+* https://github.com/RussStation/RussStation
