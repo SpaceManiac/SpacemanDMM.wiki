@@ -6,11 +6,13 @@ DM language updates apply to all components.
 * Fix `;` in proc parameters causing parse failure (#176, by Cyberboss)
 * Add missing opacity var to /mutable_appearance (by spookydonut)
 * Fix interpolated strings always being assumed to be truthy (#180)
+* Improve builtins around `bounds` vars, `/image` vars (#184, #186)
 
 ## Language Server v? <!-- was 1.2.2 -->
 * Format procpath variables in debugger
 * Add Globals alongside Arguments and Locals in debugger
 * Supply `stddef.dm` source when stepped into
+* Fix "go to definition" not working for relative-pathed proc argument types (#190)
 
 ## dmdoc v? <!-- was 1.2.1 -->
 
