@@ -16,6 +16,7 @@ Using DreamChecker 1.4
 * https://github.com/NebulaSS13/Nebula
 * https://github.com/Citadel-Station-13/Citadel-Station-13
 * https://github.com/TauCetiStation/TauCetiClassic
+* https://github.com/ParadiseSS13/Paradise
 
 Using DreamChecker 1.3
 
@@ -38,7 +39,6 @@ Using DreamChecker 1.0
 
 Not using DreamChecker
 
-* https://github.com/ParadiseSS13/Paradise
 * https://github.com/PolarisSS13/Polaris
 * https://github.com/VOREStation/VOREStation
 * https://github.com/BoHBranch/BoH-Bay
