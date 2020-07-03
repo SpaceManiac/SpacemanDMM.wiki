@@ -21,6 +21,7 @@ DM language updates apply to all components.
 * Emit error when proc is defined multiple times (by willox, #181)
 * Fix sleep/purity checks failing to cross `parent_type` boundaries in some situations
 * Add `--parse-only` flag which skips most lints
+* Fix sleeping code under `spawn()` triggering "should not sleep" lints (by Cyberboss, #177)
 
 ## DMM-Tools v? <!-- was 1.1.2 -->
 * Remove `check` subcommand in favor of `dreamchecker --parse-only`
