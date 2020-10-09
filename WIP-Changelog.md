@@ -7,8 +7,8 @@ DM language updates apply to all components.
 - Add documentation to hovers, add hovers for var uses and proc calls (by Bobbahbrown, #210)
 - Make type definitions count as an implementation rather than a reference
 - Exclude `..()` parent calls from the references list
-- Add document links for #include lines
-- Add document links for 'resource' expressions
+- Add document links for `#include` lines
+- Add document links for `'resource'` expressions
 
 ### Debugger
 - Rearrange variables pane so "Locals" is at the top
