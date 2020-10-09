@@ -33,6 +33,7 @@ DM language updates apply to all components.
 - Add lint for line comments ending in backslashes
 - Fix "relatively pathed type" warnings, which were broken by a previous update
 - Populate errortype on more errors (by Leshana, #201)
+- Fix sleep and purity lints not counting proc overrides (by spookydonut, #214)
 
 ## DMM-Tools v1.3.0 <!-- was 1.2.0 -->
 - Update renderer for /tg/ icon smooth refactor
