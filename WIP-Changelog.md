@@ -1,12 +1,20 @@
 ## DM Language
 DM language updates apply to all components.
 
+- Improve memory usage of parser significantly (about 45% for /tg/station13).
+
 ## Language Server v? <!-- was 1.4.0 -->
+
+Debugger
+- Add [Auxtools] debugging support.
+
+[Auxtools]: https://github.com/willox/auxtools
 
 ## dmdoc v? <!-- was 1.3.0 -->
 
 ## DreamChecker v? <!-- was 1.6.0 -->
 - Fix "should not sleep" to catch `world.Export` and `world.Import` (by spookydonut, #216)
-- Add warning for `return x` in spawn context (by pali6, #228) 
+- Add warning for `return x` in spawn context (by pali6, #228)
+- Add `repeat` from ripple filter to animate() parameter list
 
 ## DMM-Tools v? <!-- was 1.3.0 -->
