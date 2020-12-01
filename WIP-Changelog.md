@@ -11,6 +11,8 @@ Debugger
 [Auxtools]: https://github.com/willox/auxtools
 
 ## dmdoc v? <!-- was 1.3.0 -->
+* Types, global procs, and global vars are now always included in the module tree as well.
+* The module tree will start with the first level (usually "code") expanded.
 
 ## DreamChecker v? <!-- was 1.6.0 -->
 - Fix "should not sleep" to catch `world.Export` and `world.Import` (by spookydonut, #216)
