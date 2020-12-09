@@ -6,7 +6,7 @@ DM language updates apply to all components.
 ## Language Server v? <!-- was 1.4.0 -->
 
 Debugger
-- Add [Auxtools] debugging support.
+- Add [Auxtools] debugging support (by Willox, #230).
 
 [Auxtools]: https://github.com/willox/auxtools
 
