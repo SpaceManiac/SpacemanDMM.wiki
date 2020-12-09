@@ -13,6 +13,7 @@ Debugger
 ## dmdoc v? <!-- was 1.3.0 -->
 * Types, global procs, and global vars are now always included in the module tree as well.
 * The module tree will start with the first level (usually "code") expanded.
+* The `dmdoc.index_file` configuration option can be used to specify a file to be used as the documentation's index page.
 
 ## DreamChecker v? <!-- was 1.6.0 -->
 - Fix "should not sleep" to catch `world.Export` and `world.Import` (by spookydonut, #216)
