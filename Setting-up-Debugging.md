@@ -9,6 +9,42 @@ Install the [DreamMaker Language Client][dmlc] extension for [Visual Studio Code
 
 ## Setting up debugging
 
+### Auxtools (new and shiny)
+
+To enable debugging on your codebase, first add the following code to a new file in your codebase:
+
+```dm
+/proc/auxtools_stack_trace(msg)
+	CRASH(msg)
+
+/proc/enable_debugging(mode, port)
+	CRASH("auxtools not loaded")
+
+/world/New()
+	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
+	if (debug_server)
+		call(debug_server, "auxtools_init")()
+		enable_debugging()
+	. = ..()
+
+/world/Del()
+	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
+	if (debug_server)
+		call(debug_server, "auxtools_shutdown")()
+	. = ..()
+```
+
+Then add the following block to `SpacemanDMM.toml` in the same folder as your `.dme`, or create it if it does not exist:
+```toml
+[debugger]
+engine = "auxtools"
+```
+
+The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
+
+### Extools (being phased out)
+<details>
+
 To enable debugging on your codebase, add this proc and call it at the top of `/world/New()`:
 
 ```dm
@@ -19,6 +55,8 @@ To enable debugging on your codebase, add this proc and call it at the top of `/
 ```
 
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
+
+</details>
 
 ## Using the debugger
 
@@ -69,6 +107,8 @@ Edit `launch.json` and remove or comment out the `"preLaunchTask"` line.
 DreamSeeker and the debug hooks will work under Wine with no additional configuration. Use an attach configuration if running DreamDaemon under Wine. Debugging the Linux-native DreamDaemon is not currently supported.
 
 ### Attach configurations
+
+> This documentation is not yet updated for Auxtools, but the technique is similar.
 
 Mode and port parameters can be passed to `debug_initialize`. The default is as if you had written:
 ```dm
