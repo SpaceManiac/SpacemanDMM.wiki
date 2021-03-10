@@ -2,6 +2,7 @@
 DM language updates apply to all components.
 
 - Improve memory usage of parser significantly (about 45% for /tg/station13).
+- Add new 514.1549 features and increment DM version constants to match (by spookydonut)
 
 ## Language Server v? <!-- was 1.4.0 -->
 
