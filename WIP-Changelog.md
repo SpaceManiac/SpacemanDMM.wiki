@@ -2,6 +2,8 @@
 DM language updates apply to all components.
 
 - Improve memory usage of parser significantly (about 45% for /tg/station13).
+- Add 514 builtins support (by ZeWaka, #240)
+- Add new particle variable added by 514.1547 (by ZeWaka, #246)
 - Add new 514.1549 features and increment DM version constants to match (by spookydonut)
 
 ## Language Server v? <!-- was 1.4.0 -->
@@ -20,6 +22,7 @@ Debugger
 - Fix "should not sleep" to catch `world.Export` and `world.Import` (by spookydonut, #216)
 - Add warning for `return x` in spawn context (by pali6, #228)
 - Add `repeat` from ripple filter to animate() parameter list
+- Fix flag values for filters (by ZeWaka, #243)
 - Add detection of sleeping client procs (by spookydonut, #252)
 - Fix missing detection of world `Import()`/`Export()` calls (by spookydonut, #252)
 
