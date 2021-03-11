@@ -7,7 +7,7 @@ DM language updates apply to all components.
 - Add new 514.1549 features and increment DM version constants to match (by spookydonut)
 
 ## Language Server v1.4.1 <!-- was 1.4.0 -->
-No specific changes.
+- No specific changes.
 
 ## Debugger
 - Add [Auxtools] debugging support (by Willox, #230).
@@ -28,4 +28,4 @@ No specific changes.
 - Fix missing detection of world `Import()`/`Export()` calls (by spookydonut, #252)
 
 ## DMM-Tools v1.3.1 <!-- was 1.3.0 -->
-No specific changes.
+- No specific changes.
