@@ -20,5 +20,7 @@ Debugger
 - Fix "should not sleep" to catch `world.Export` and `world.Import` (by spookydonut, #216)
 - Add warning for `return x` in spawn context (by pali6, #228)
 - Add `repeat` from ripple filter to animate() parameter list
+- Add detection of sleeping client procs (by spookydonut, #252)
+- Fix missing detection of world Import()/Export() calls (by spookydonut, #252)
 
 ## DMM-Tools v? <!-- was 1.3.0 -->
