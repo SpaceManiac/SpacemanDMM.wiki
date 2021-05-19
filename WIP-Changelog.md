@@ -3,7 +3,7 @@ This release's headline is BYOND 514 support, thanks largely to ZeWaka and spook
 ## DM Language
 DM language updates apply to all components.
 
-- Improve memory usage of parser significantly (about 45% for /tg/station13).
+- Improve memory usage of parser significantly, about 45% for /tg/station13 (#113).
 - Add BYOND 514 entries to the builtins table (by ZeWaka, #240).
 - Add new particle variable added by 514.1547 (by ZeWaka, #246).
 - Fix `new x[y]` being parsed incorrectly (by Willox, #257).
@@ -15,7 +15,7 @@ DM language updates apply to all components.
 ## Language Server v1.5.0
 - Track disk I/O separately from parsing in the load time report.
 
-## Debugger
+### Debugger
 - Add [auxtools] debugging support (by Willox, #230).
   - Meant to eventually replace extools, which is no longer maintained.
   - Debug console allows evaluating expressions (by Willox, #263).
