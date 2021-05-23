@@ -17,6 +17,9 @@ To enable debugging on your codebase, first add the following code to a new file
 /proc/auxtools_stack_trace(msg)
 	CRASH(msg)
 
+/proc/auxtools_expr_stub()
+	CRASH("auxtools not loaded")
+
 /proc/enable_debugging(mode, port)
 	CRASH("auxtools not loaded")
 
