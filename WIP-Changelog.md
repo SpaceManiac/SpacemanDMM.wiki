@@ -6,6 +6,7 @@ DM language updates apply to all components.
 ### Debugger
 
 ## dmdoc v? <!-- was 1.4.0 -->
+* Fix crash if a type proc and global proc with the same name were both documented (#268).
 
 ## DreamChecker v? <!-- was 1.7.0 -->
 
