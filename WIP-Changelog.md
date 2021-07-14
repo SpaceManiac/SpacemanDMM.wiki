@@ -10,4 +10,6 @@ DM language updates apply to all components.
 
 ## DreamChecker v? <!-- was 1.7.0 -->
 
+* Fix particles not actually being assumed to be particles by TiviPlus (#275)
+
 ## DMM-Tools v? <!-- was 1.3.1 -->
