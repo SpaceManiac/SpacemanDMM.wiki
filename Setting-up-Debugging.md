@@ -49,7 +49,7 @@ The debugging hooks will automatically activate when the project is run with F5.
 
 The debugger relies on BYOND constantly running DM code. If e.g. you're trying to debug a newly created project, this may not be the case. If you don't have some sort of main game loop, you can edit `/world/New` to loop indefinitely to solve that issue:
 
-```
+```dm
 /world/New()
 	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
 	if (debug_server)
