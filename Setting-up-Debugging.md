@@ -45,6 +45,22 @@ engine = "auxtools"
 
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
 
+#### Adding to a non-ss13 codebase
+
+The debugger relies on BYOND constantly running DM code. If e.g. you're trying to debug a newly created project, this may not be the case. If you don't have some sort of main game loop, you can edit `/world/New` to loop indefinitely to solve that issue:
+
+```
+/world/New()
+	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
+	if (debug_server)
+		call(debug_server, "auxtools_init")()
+		enable_debugging()
+	. = ..()
+
+    while(1)
+        sleep(5)
+```
+
 ### Extools (being phased out)
 <details>
 
@@ -58,7 +74,6 @@ To enable debugging on your codebase, add this proc and call it at the top of `/
 ```
 
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
-
 </details>
 
 ## Using the debugger
