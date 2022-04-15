@@ -13,5 +13,6 @@ DM language updates apply to all components.
 ## DreamChecker v1.7.1 <!-- was 1.7.0 -->
 
 * Fix particles not actually being assumed to be particles by TiviPlus (#275)
+* Fix Sleep/Purity checks being skipped under certain overrides by Fira (#311)
 
 ## DMM-Tools v? <!-- was 1.3.1 -->
