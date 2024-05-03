@@ -26,14 +26,14 @@ To enable debugging on your codebase, first add the following code to a new file
 /world/New()
 	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
 	if (debug_server)
-		call(debug_server, "auxtools_init")()
+		call_ext(debug_server, "auxtools_init")()
 		enable_debugging()
 	. = ..()
 
 /world/Del()
 	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
 	if (debug_server)
-		call(debug_server, "auxtools_shutdown")()
+		call_ext(debug_server, "auxtools_shutdown")()
 	. = ..()
 ```
 
@@ -53,7 +53,7 @@ The debugger relies on BYOND constantly running DM code. If e.g. you're trying t
 /world/New()
 	var/debug_server = world.GetConfig("env", "AUXTOOLS_DEBUG_DLL")
 	if (debug_server)
-		call(debug_server, "auxtools_init")()
+		call_ext(debug_server, "auxtools_init")()
 		enable_debugging()
 	. = ..()
 
@@ -70,7 +70,7 @@ To enable debugging on your codebase, add this proc and call it at the top of `/
 /world/proc/enable_debugger()
     var/dll = world.GetConfig("env", "EXTOOLS_DLL")
     if (dll)
-        call(dll, "debug_initialize")()
+        call_ext(dll, "debug_initialize")()
 ```
 
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
@@ -132,7 +132,7 @@ Mode and port parameters can be passed to `debug_initialize`. The default is as 
 ```dm
 var/mode = world.GetConfig("env", "EXTOOLS_MODE") || "NONE"
 var/port = world.GetConfig("env", "EXTOOLS_PORT") || "2448"
-call(dll, "debug_initialize")(mode, port)
+call_ext(dll, "debug_initialize")(mode, port)
 ```
 
 Set `EXTOOLS_MODE` when running DreamSeeker or DreamDaemon or adjust `enable_debuger` to pass one of the following modes:
