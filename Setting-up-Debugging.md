@@ -9,8 +9,6 @@ Install the [DreamMaker Language Client][dmlc] extension for [Visual Studio Code
 
 ## Setting up debugging
 
-### Auxtools (new and shiny)
-
 To enable debugging on your codebase, first add the following code to a new file in your codebase:
 
 ```dm
@@ -37,15 +35,9 @@ To enable debugging on your codebase, first add the following code to a new file
 	. = ..()
 ```
 
-Then add the following block to `SpacemanDMM.toml` in the same folder as your `.dme`, or create it if it does not exist:
-```toml
-[debugger]
-engine = "auxtools"
-```
-
 The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
 
-#### Adding to a non-ss13 codebase
+### Adding to a non-ss13 codebase
 
 The debugger relies on BYOND constantly running DM code. If e.g. you're trying to debug a newly created project, this may not be the case. If you don't have some sort of main game loop, you can edit `/world/New` to loop indefinitely to solve that issue:
 
@@ -60,21 +52,6 @@ The debugger relies on BYOND constantly running DM code. If e.g. you're trying t
     while(1)
         sleep(5)
 ```
-
-### Extools (being phased out)
-<details>
-
-To enable debugging on your codebase, add this proc and call it at the top of `/world/New()`:
-
-```dm
-/world/proc/enable_debugger()
-    var/dll = world.GetConfig("env", "EXTOOLS_DLL")
-    if (dll)
-        call_ext(dll, "debug_initialize")()
-```
-
-The debugging hooks will automatically activate when the project is run with F5. Use Ctrl+F5 to run without debugging. The debugging hooks will not activate when not configured, so this code can be safely committed to source control.
-</details>
 
 ## Using the debugger
 
@@ -96,7 +73,7 @@ Ensure that debugging information is enabled for your project by adding `#define
 
 Alternatively, in DreamMaker's Build > Preferences menu, check this box:
 
-> ![Generate debugging information](https://i.imgur.com/09Af9Tt.png)
+> ![Generate debugging information](https://github.com/user-attachments/assets/69fcf9bd-7add-4659-89f0-6f01c22371a9)
 
 ### "Could not find task 'dm: build - yourstation.dme'"
 
@@ -126,25 +103,24 @@ DreamSeeker and the debug hooks will work under Wine with no additional configur
 
 ### Attach configurations
 
-> This documentation is not yet updated for Auxtools, but the technique is similar.
-
-Mode and port parameters can be passed to `debug_initialize`. The default is as if you had written:
+Mode and port parameters can be passed to `enable_debugger`. The default is as if you had written:
 ```dm
-var/mode = world.GetConfig("env", "EXTOOLS_MODE") || "NONE"
-var/port = world.GetConfig("env", "EXTOOLS_PORT") || "2448"
-call_ext(dll, "debug_initialize")(mode, port)
+var/mode = world.GetConfig("env", "AUXTOOLS_DEBUG_MODE") || "NONE"
+var/port = world.GetConfig("env", "AUXTOOLS_DEBUG_PORT") || "2448"
+call_ext(dll, "auxtools_init")()
+enable_debugger(mode, port)
 ```
 
-Set `EXTOOLS_MODE` when running DreamSeeker or DreamDaemon or adjust `enable_debuger` to pass one of the following modes:
+Set `AUXTOOLS_DEBUG_MODE` when running DreamSeeker or DreamDaemon or adjust `enable_debuger` to pass one of the following modes:
 
 * BACKGROUND: listen for connections on the given port in the background.
 * BLOCK: wait for a connection on the given port before resuming.
 
 Edit `launch.json`, click "Add Configuration", and choose "BYOND: Attach to debugger". Ensure the
-port numbers match. You will also need to set `EXTOOLS_DLL`.
+port numbers match. You will also need to set `AUXTOOLS_DEBUG_DLL`.
 
 Read more about [world.GetConfig](http://www.byond.com/docs/ref/info.html#/world/proc/GetConfig).
 
-### Bundled Extools
+### Bundled Auxtools
 
-To ensure compatibility, debug adapter releases bundle a copy of the `extools.dll` debugging hooks which they know how to communicate with and set `EXTOOLS_DLL` accordingly. To use a locally built DLL, set the `dreammaker.extoolsDLL` key in Visual Studio Code's `settings.json`. This setting is not currently exposed in the UI.
+To ensure compatibility, debug adapter releases bundle a copy of the `debug_server.dll` debugging hooks which they know how to communicate with and set `AUXTOOLS_DEBUG_DLL` accordingly. To use a locally built DLL, set the "Dreammaker: Debug Server Dll" key in Visual Studio Code's settings.
