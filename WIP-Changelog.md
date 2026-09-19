@@ -12,17 +12,17 @@ Core updates apply to all components.
 * Add builtins:
   * `/icon/proc/RscFile` and `/sound/proc/RscFile` (#416).
   * `/world/var/process` (by forgman6, #456).
-* Optimize parsing by interning keywords and other builtin strings.
 * Gracefully resume parsing after previously fatal tree-scope parsing errors:
   * `/var/1 = 1`, such as from `/var/OPEN = 1` where `OPEN` is a macro.
   * Tree-scope `..()`, which has no effect.
   * Tree-scope empty blocks, such as from indented block comments, which have no effect.
 * Improve accuracy of "check for extra indentation" note location on certain rare parse errors.
+* Optimize parsing by interning keywords and other builtin strings.
 
 ## Language Server
 
 * Add hover and go-to-definition for `/typepath::variable` syntax (by ZeWaka, #477).
-* Show values of `__FILE__` and `__LINE__` on hover (by Cyberboss, #358).
+* Add hover for `__FILE__` and `__LINE__` (by Cyberboss, #358).
 * Fix go-to-definition failing on variables named `list`, `alist`, `input`, `locate`, and `pick`.
 * Optimize the object tree browser and enable it by default.
 * Distinguish constants, constructors, and methods in the object tree browser.
